@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">DemoApp</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="auth.html">Login / Register</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container dashboard-main">
+    <section class="dashboard-card">
+      <div class="dashboard-header">
+        <h1>Dashboard</h1>
+        <button id="logoutBtn" class="btn btn-secondary">Logout</button>
+      </div>
+      <div id="userInfo" class="user-info"></div>
+      <div class="section-title">
+        <h2>Registered Users</h2>
+      </div>
+      <div id="usersList" class="users-list"></div>
+      <div class="section-title">
+        <h2>Update Your Account</h2>
+      </div>
+      <form id="updateForm" class="form-card">
+        <div class="form-group">
+          <label for="updateName">Name</label>
+          <input type="text" id="updateName" placeholder="New name" />
+        </div>
+        <div class="form-group">
+          <label for="updateEmail">Email</label>
+          <input type="email" id="updateEmail" placeholder="New email" />
+        </div>
+        <div class="form-group">
+          <label for="updatePassword">Password</label>
+          <input type="password" id="updatePassword" placeholder="New password" />
+        </div>
+        <button type="submit" class="btn btn-full">Update Profile</button>
+        <p class="message" id="updateMessage"></p>
+      </form>
+    </section>
+  </main>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>
